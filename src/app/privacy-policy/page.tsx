@@ -11,7 +11,7 @@ export const metadata = {
   alternates: { canonical: "/privacy-policy" },
 };
 
-const LAST_UPDATED = "November 7, 2026";
+const LAST_UPDATED = "December 23, 2026";
 const COMPANY = "Truffl d.o.o.";
 const ADDRESS = "Savska 13, 10291 Prudnice, Croatia";
 const SUPPORT_EMAIL = "tomislav@horseandradish.hr";
@@ -33,7 +33,7 @@ export default function PrivacyPolicyPage() {
               Web Editor: Inspect & Edit
             </span>
             <span className="mx-2">•</span>
-            Last Updated: <time dateTime="2026-11-07">{LAST_UPDATED}</time>
+            Last Updated: <time dateTime="2026-12-23">{LAST_UPDATED}</time>
           </p>
         </header>
 
@@ -289,7 +289,7 @@ export default function PrivacyPolicyPage() {
             <li><code>ai_js_generation_failed</code> — includes the AI provider ID and error message</li>
             <li><code>ai_html_edit_generated</code>, <code>ai_html_edit_failed</code> — includes which editor was used and the generated code length (or the error message); never the page content sent to the provider</li>
             <li><code>storage_item_set</code>, <code>storage_item_deleted</code>, <code>storage_cleared</code> — includes which storage type was affected (localStorage, sessionStorage, or cookies); never includes keys or values</li>
-            <li><code>paywall_shown</code>, <code>paywall_dismissed</code> — includes the trigger and outcome</li>
+            <li><code>paywall_shown</code>, <code>paywall_dismissed</code> — includes the trigger, the feature that opened the paywall, and the outcome</li>
             <li><code>purchase_started</code>, <code>purchase_completed</code>, <code>purchase_cancelled</code>, <code>purchase_failed</code> — includes the product ID</li>
             <li><code>restore_completed</code>, <code>restore_failed</code></li>
             <li><code>customer_center_opened</code></li>
